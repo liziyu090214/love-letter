@@ -1,0 +1,3 @@
+([('MyLoveMessage',
+   '/Users/liziyu/python_projects/dist/MyLoveMessage',
+   'EXECUTABLE')],)
